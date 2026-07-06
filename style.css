@@ -1,0 +1,227 @@
+:root{
+    --clr-White: hsl(0, 0%, 100%);
+
+    --clr-Stone-100: hsl(30, 54%, 90%);
+    --clr-Stone-150: hsl(30, 18%, 87%);
+    --clr-Stone-600: hsl(30, 10%, 34%);
+    --clr-Stone-900: hsl(24, 5%, 18%);
+
+    --clr-Brown-800: hsl(14, 45%, 36%);
+
+    --clr-Rose-800: hsl(332, 51%, 32%);
+    --clr-Rose-50: hsl(330, 100%, 98%);
+}
+
+/* 
+font-family: "Young Serif", serif;
+font-weight: 400;
+
+font-family: "Outfit", sans-serif; 
+weights: 400, 600, 700 */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1,h2{
+    font-family: "Young Serif", serif;
+}
+
+h2{
+    font-weight: 400;
+}
+
+h2, td{
+    color: var(--clr-Brown-800);
+}
+
+p, li, th, td {
+    color: var(--clr-Stone-600);
+    font-family: "Outfit", sans-serif;
+}
+
+ul, ol{
+    padding-left: 25px;
+}
+
+li::marker{
+    color: var(--clr-Brown-800);
+}
+
+/* FOR THE BULLET STYLE */
+ul {
+  list-style: none;
+  padding-left: 1.5rem;
+}
+
+ul li {
+  position: relative;
+}
+
+ul li::before {
+  content: "•";
+  position: absolute;
+  left: -1rem;
+  top: -3px;
+  color: var(--clr-Brown-800);
+  font-size: 1.3rem;
+}
+
+
+body{
+    min-height: 100vh;
+    background-color: var(--clr-Stone-100);
+}
+
+.container{
+    max-width: 700px;
+    margin: 2rem auto;
+    background-color: var(--clr-White);
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+/* STYLING FOR THE FIRST SECTION */
+.container img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.recipe-name h1{
+    font-weight: 400;
+    color: var(--clr-Stone-900);
+    padding-top: 15px;
+
+}
+
+.recipe-name p{
+    padding: 1.5rem 0;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.preparation-info{
+    background-color: var(--clr-Rose-50);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.preparation-info .title{
+    font-size: 20px;
+    color: var(--clr-Rose-800);
+    font-weight: 600;
+    display: inline;
+    padding: 10px;
+}
+
+.preparation-info ul::marker{
+    color: var(--clr-Rose-800);
+}
+
+.preparation-info ul{
+    margin: 10px 0;
+    line-height: 2;
+}
+
+.preparation-info ul li{
+    padding-left: 2rem;
+}
+
+.preparation-info ul li::before {
+  left: -5px;
+  top: -3px;
+}
+
+/* STYLING FOR THE SECOND SECTION */
+
+.ingredients-section{
+    padding: 1.5rem 0;
+}
+
+.ingredients-section h2{
+    padding-bottom: 1.5rem;
+}
+
+.ingredients-section ul{
+    line-height: 2;
+}
+
+/* STYLING FOR THE THIRD SECTION */
+
+.instruction-section{
+    padding: 1.5rem 0;
+}
+
+.instruction-section h2{
+    padding-bottom: 1.5rem;
+}
+
+.instruction-section ol{
+    line-height: 2;
+}
+
+.instruction-section ol li{
+    padding-left: 1rem;
+}
+
+.instruction-section ol li::marker{
+    font-weight: bold;
+}
+
+/* STYLING FOR THE FOURTH OR LAST SECTION */
+
+.nutrition-section{
+    padding: 1.5rem 0;
+
+}
+
+.nutrition-section h2{
+    padding-bottom: 1.5rem;
+}
+
+/* FOR THE TABLE */
+
+.nutrition-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+
+.nutrition-section tr:not(:last-child) {
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-section th,
+.nutrition-section td {
+  padding: 0.9rem 2rem;
+}
+
+.nutrition-section th {
+  text-align: left;
+  font-weight: 400;
+  color: hsl(30, 10%, 34%);
+}
+
+.nutrition-section td {
+  font-weight: 700;
+  color: hsl(14, 45%, 36%);
+}
+
+/* FOR THE MOBILE-VIEW LAYOUT */
+
+@media (max-width: 768px){
+
+    .container{
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .container img{
+        border-radius: 0;
+    }
+
+    .content{
+        padding: 2rem;
+    }
+}
